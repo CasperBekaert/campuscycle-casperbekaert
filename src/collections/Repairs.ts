@@ -20,17 +20,11 @@ export const Repairs: CollectionConfig = {
       name: 'description',
       type: 'textarea',
     },
-    // Reverse side of Bookings.repairs: list bookings that include this repair.
+    // Reverse side from the W6 instructions; only editors may read booking details.
     {
-      name: 'bookings',
-      type: 'join',
-      collection: 'bookings',
-      on: 'repairs',
+      ...({ name: 'bookings', type: 'join', collection: 'bookings', on: 'repairs' } as const),
       access: {
         read: editorsOnlyField,
-      },
-      admin: {
-        description: 'Bookings that include this repair, via Bookings.repairs.',
       },
     },
   ],
