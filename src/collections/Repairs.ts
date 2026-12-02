@@ -20,7 +20,7 @@ export const Repairs: CollectionConfig = {
       name: 'description',
       type: 'textarea',
     },
-    // Add new repair fields here.
+    // Reverse side of Bookings.repairs: list bookings that include this repair.
     {
       name: 'bookings',
       type: 'join',
