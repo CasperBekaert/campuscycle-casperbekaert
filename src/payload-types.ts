@@ -416,9 +416,6 @@ export interface Repair {
   name: string;
   price: number;
   description?: string | null;
-  /**
-   * Bookings that include this repair, via Bookings.repairs.
-   */
   bookings?: {
     docs?: (number | Booking)[];
     hasNextPage?: boolean;
