@@ -29,6 +29,9 @@ export const Repairs: CollectionConfig = {
       access: {
         read: editorsOnlyField,
       },
+      admin: {
+        description: 'Bookings that include this repair, via Bookings.repairs.',
+      },
     },
   ],
 }
